@@ -1,0 +1,6 @@
+policy,defects_caught,defects_missed,good_items_stopped,cost_eur_per_1000,saving_vs_do_nothing_eur_per_1000
+do_nothing,0,671,0,50527.10843373494,0.0
+stop_all_class_B,609,62,61,8032.128514056225,42494.97991967871
+logistic_regression_threshold_0.5,609,62,61,8032.128514056225,42494.97991967871
+logistic_regression_cost_threshold_0.067,613,58,160,8247.991967871487,42279.11646586345
+perfect_foresight,671,0,0,3368.4738955823295,47158.63453815261

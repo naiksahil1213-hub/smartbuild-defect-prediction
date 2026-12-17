@@ -1,0 +1,6 @@
+,rows_flagged
+width_over_1000,20
+weight_over_1e7_kg,20
+pressure_negative,20
+quality_negative,20
+any_rule,40
